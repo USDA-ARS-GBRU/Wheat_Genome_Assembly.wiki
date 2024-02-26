@@ -2,4 +2,4 @@ This repository stores the code used to develop two long-read based wheat genome
 
 ### _De Novo_ Genome Assembly
 
-- [Assembly](https://github.com/USDA-ARS-GBRU/Arachis_cardenasii_Introgression/wiki/01_Genome_Assembly)
+- [Adaptor Removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
