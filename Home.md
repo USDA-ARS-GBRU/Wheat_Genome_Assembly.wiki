@@ -2,7 +2,7 @@ This repository stores the code used to develop two long-read based wheat genome
 
 ### Wheat (_Triticum aestivum_) Whole Genome Assembly
 
-Use of a high performance computer is needed. Scripts are written for SLURM batch job submission to a high-performance computing cluster. Quality control steps are included throughout the workflow.
+Use of a high performance computer is needed; scripts are written for SLURM batch job submission to a high-performance computing cluster. Quality control steps are included throughout the workflow. For each step, a script using AGS2000 is given as an example. The CERES file paths to scripts for both soft red winter wheat assemblies (AGS2000 and Hilliard) are given for each step.
 
 STEPS:
 1. [Adaptor removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
@@ -11,4 +11,4 @@ STEPS:
 1. [RagTag scaffold assembly](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/04_RagTag_scaffold_assembly)
 1. [gfastats summary statistics](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/03_gfastats_summary_statistics)
 1. [Alignment-based QC](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/06_Alignment%E2%80%90based_QC)
-1. [Input read mapping QC]
+1. [Input read mapping QC](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/07_Input_read_mapping_QC)
