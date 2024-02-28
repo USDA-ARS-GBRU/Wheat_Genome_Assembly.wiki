@@ -1,6 +1,4 @@
-Asssembly summary statistics were computed using gfastats:
-
-[https://github.com/vgl-hub/gfastats/tree/main/instructions](https://github.com/vgl-hub/gfastats/tree/main/instructions)
+Asssembly summary statistics were computed using gfastats: [https://github.com/vgl-hub/gfastats/tree/main/instructions](https://github.com/vgl-hub/gfastats/tree/main/instructions)
 
 CERES script path: 
 /project/gbru_wheat/Assemblies-AGS2000/run-gfastats-final-assembly.sh
