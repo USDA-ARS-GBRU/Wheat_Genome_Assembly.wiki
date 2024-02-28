@@ -2,50 +2,68 @@ A reference-guided scaffolding approach was used to generate a pseudomolecule-sc
 
 CERES file path: 
 
-AGS2000: 
+AGS2000: */90daydata/gbru_wheat/ragtag/run-qryAGS2000a4-refAttraktion-1B1R-swap.sh*
 
 Hilliard: */90daydata/gbru_wheat/ragtag/run-qryHilliarda3-refAttraktion.sh*
 
 Script:
 
-#!/bin/bash
+`#!/bin/bash`
 
-#SBATCH --job-name="ragtagHA" 
-#SBATCH -N 1
-#SBATCH -n 16
-#SBATCH --mem=200G
-#SBATCH -p short
-#SBATCH --time=2-00:00:00
-#SBATCH --mail-user=dmmille7@ncsu.edu   # email address
-#SBATCH --mail-type=END
-#SBATCH --mail-type=FAIL
-#SBATCH --output="qryHilliarda3-refAttraktion-%j.out"
-#SBATCH --error="qryHilliarda3-refAttraktion-%j.err"
+`#SBATCH --job-name="ragtagAA" `
 
-module load ragtag/2.1.0
+`#SBATCH -N 1`
 
+`#SBATCH -n 16`
 
-# transfer input files
-echo copy files
-date
+`#SBATCH --mem=200G`
 
-#cp reference fasta
-#cp /project/gbru_wheat/comparison-assemblies/Attraktion/Attraktion_chr_reordered.fasta .
+`#SBATCH -p short`
 
-#cp query fasta
-#cp /90daydata/gbru_wheat/hifiasm14/Hilliard-assemblies/trim10default/Hifiasm18_Hilliarda3_trim10default.asm.bp.p_ctg.fasta ./Hilliarda3.hifiasm.contig.fasta
-# also save a copy of new contig assembly to project directory !
-#cp /90daydata/gbru_wheat/hifiasm14/Hilliard-assemblies/trim10default/Hifiasm18_Hilliarda3_trim10default.asm.bp.p_ctg.fasta /project/gbru_wheat/Assemblies-Hilliard/Hilliarda3.hifiasm.contig.fasta
+`#SBATCH --time=2-00:00:00`
+
+`#SBATCH --mail-user=dmmille7@ncsu.edu   # email address`
+
+`#SBATCH --mail-type=END`
+
+`#SBATCH --mail-type=FAIL`
+
+`#SBATCH --output="qryAGS2000a4-ref1B1RswapAttraktion-%j.out"`
+
+`#SBATCH --error="qryAGS2000a4-ref1B1RswapAttraktion-%j.err"`
+
+`module load ragtag/2.1.0`
 
 
+`# transfer input fastas to TMPDIR`
+`#echo copy files`
 
-# run RagTag scaffolding 
-echo begin running RagTag ~
-date
+`#date`
 
-ragtag.py scaffold --mm2-params '-I 200g -x asm5' -t ${SLURM_NTASKS} -u -o ./qryHilliarda3-refAttraktion-redo-output Attraktion_chr_reordered.fasta Hilliarda3.hifiasm.contig.fasta
+`#cp reference fasta`
 
-echo RagTag complete!
-date
+`cp /project/gbru_wheat/comparison-assemblies/Attraktion_1B1R_swap_1B.fa .`
+
+`#cp AGS2000a1 query fasta`
+
+`cp /90daydata/gbru_wheat/hifiasm14/AGS2000-assemblies/trim18default/Hifiasm18_AGS2000a4_trim18default.asm.bp.p_ctg.fasta .`
 
 
+`# run RagTag scaffolding`
+
+`echo begin running RagTag ~`
+
+`date`
+
+
+`#cd $TMPDIR`
+
+`ragtag.py scaffold --mm2-params '-I 200g -x asm5' -t ${SLURM_NTASKS} -u -o ./qryAGS2000a4-refAttraktion-1B1R-swap-output 
+Attraktion_1B1R_swap_1B.fa Hifiasm18_AGS2000a4_trim18default.asm.bp.p_ctg.fasta`
+															    
+`#rsync -av qryAGS2000a4-refAttraktion-1B1R-swap-output /90daydata/gbru_wheat/ragtag/`
+
+
+`echo RagTag complete!`
+
+`date`
