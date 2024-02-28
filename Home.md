@@ -10,5 +10,5 @@ STEPS:
 3. [gfastats summary statistics](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/03_gfastats_summary_statistics)
 1. [RagTag scaffold assembly](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/04_RagTag_scaffold_assembly)
 1. [gfastats summary statistics](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/03_gfastats_summary_statistics)
-1. [Alignment-based QC]
+1. [Alignment-based QC](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/06_Alignment%E2%80%90based_QC)
 1. [Input read mapping QC]
