@@ -2,8 +2,7 @@ This repository stores the code used to develop two long-read based wheat genome
 
 ### Wheat (_Triticum aestivum_) Whole Genome Assembly
 
-- [BAM to FASTA file]
-- [Adapter removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
+- [Adaptor removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
 - [Hifiasm contig assembly]
 - [gfastats summary statistics]
 - [RagTag scaffold assembly]
