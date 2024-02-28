@@ -1,8 +1,8 @@
-This repository stores the code used to develop two long-read based wheat genome sequences using PacBio HiFi sequencing input data.
+This repository stores the code used to develop two long-read based wheat genome sequences using PacBio HiFi sequencing input data. The CERES file paths to scripts for both soft red winter wheat assemblies (cv. 'AGS2000' and 'Hilliard') are given for each step in the below process.
 
 ### Wheat (_Triticum aestivum_) Whole Genome Assembly
 
-Use of a high performance computer is needed; scripts are written for SLURM batch job submission to a high-performance computing cluster. Quality control steps are included throughout the workflow. For each step, a script using AGS2000 is given as an example. The CERES file paths to scripts for both soft red winter wheat assemblies (AGS2000 and Hilliard) are given for each step.
+Use of a high performance computer is needed; scripts are written for SLURM batch job submission to a high-performance computing cluster. Quality control steps are included throughout the workflow. For each step, a script using AGS2000 is given as an example. 
 
 STEPS:
 1. [Adaptor removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
