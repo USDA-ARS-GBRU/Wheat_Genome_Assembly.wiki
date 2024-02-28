@@ -2,6 +2,9 @@ This repository stores the code used to develop two long-read based wheat genome
 
 ### Wheat (_Triticum aestivum_) Whole Genome Assembly
 
+Use of a high performance computer is needed. Scripts are written for SLURM batch job submission to a high-performance computing cluster.
+
+STEPS:
 1. [Adaptor removal](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/01_Adaptor-Removal)
 2. [Hifiasm contig assembly](https://github.com/USDA-ARS-GBRU/Wheat_Genome_Assembly/wiki/02_Hifiasm_contig_assembly)
 3. [gfastats summary statistics]
