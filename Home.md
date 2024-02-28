@@ -1,6 +1,6 @@
 This repository stores the code used to develop two long-read based wheat genome sequences using PacBio HiFi sequencing input data.
 
-### Wheat (_Triticum aestivum_) Whole Genome Assembly
+### Wheat (_Triticum aestivum_) Whole Genome Assembly and Quality Control
 
 Use of a high performance computer is needed. Scripts are written for SLURM batch job submission to a high-performance computing cluster.
 
