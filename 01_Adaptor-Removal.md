@@ -1,4 +1,4 @@
-Some contaminant sequences from adapters used in library preparation may remain after generation of HiFi circular consensus sequences (CCS). Removal of these contaminant sequences should be done prior to contig assembly. 
+Some contaminant sequences from adapters used in library preparation may remain after generation of HiFi circular consensus sequences (CCS). Removal of these contaminant sequences should be done prior to contig assembly. This was done using HiFiAdapterFilt: [https://github.com/sheinasim/HiFiAdapterFilt](https://github.com/sheinasim/HiFiAdapterFilt)
 
 CERES file path: */project/gbru_wheat/RawData-AGS2000/run-remove-adapters.sh*
 
