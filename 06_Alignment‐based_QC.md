@@ -235,232 +235,376 @@ Script:
 `##### chr 2B #####`
 
 `reference=Attraktion_chr2B`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 2D #####`
 
 `reference=Attraktion_chr2D`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 3A #####`
 
 `reference=Attraktion_chr3A`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 3B #####`
 
 `reference=Attraktion_chr3B`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 3D #####`
 
 `reference=Attraktion_chr3D`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 4A #####`
 
 `reference=Attraktion_chr4A`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 4B #####`
 
 `reference=Attraktion_chr4B`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
 `##### chr 4D #####`
 
 `reference=Attraktion_chr4D`
+
 `echo running nucmer $reference to $sample `
 
 `nucmer --prefix="$reference"_to_"$sample" --maxgap=500 --mincluster=100 --threads=40 /project/gbru_wheat/comparison-assemblies/Attraktion/$reference.fasta $sample.fasta`
 
 `#filter file`
+
 `echo start filtering delta files`
+
 `date`
+
 `delta-filter -l 5000 -i 99 -u 99 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `delta-filter -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 98 -u 98 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `delta-filter -g -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `delta-filter -l 5000 -i 97 -u 97 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `delta-filter -l 5000 -i 95 -u 95 "$reference"_to_"$sample".delta > "$reference"_to_"$sample"_l5000i95u95.delta`
 
 `#make plots`
+
 `echo create mummer plots`
+
 `date`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i99u99 --png -large "$reference"_to_"$sample"_l5000i99u99.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i98u98 --png -large "$reference"_to_"$sample"_l5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i98u98 --png -large "$reference"_to_"$sample"_gl5000i98u98.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_gl5000i97u97 --png -large "$reference"_to_"$sample"_gl5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i97u97 --png -large "$reference"_to_"$sample"_l5000i97u97.delta`
+
 `mummerplot -p "$reference"_to_"$sample"_l5000i95u95 --png -large "$reference"_to_"$sample"_l5000i95u95.delta`
+
 `date `
 
 
