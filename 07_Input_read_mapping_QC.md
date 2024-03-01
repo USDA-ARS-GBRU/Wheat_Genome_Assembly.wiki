@@ -8,8 +8,8 @@ Hilliard: */90daydata/gbru_wheat/minimap2/Hilliarda4-PBreads/run_minimap2_all.sh
 
 Script:
 
-`#!/bin/bash
-#SBATCH -N 1`
+`#!/bin/bash`
+`#SBATCH -N 1`
 
 `#SBATCH -n 32`
 
